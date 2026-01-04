@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>文化咖啡店</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", Arial, sans-serif;
+      background-color: #f5f2ee;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+    }
+    nav {
+      background-color: #3e2723;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 20px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background-color: #5d4037;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 32px;
+    }
+    .about, .menu, .contact {
+      background-color: white;
+      border-radius: 8px;
+      padding: 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .menu-item {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+    }
+    .menu-item h3 {
+      margin: 10px 0;
+    }
+    .menu-item p {
+      color: #666;
+    }
+    footer {
+      background-color: #3e2723;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 25px;
+      background-color: #6d4c41;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background-color: #8d6e63;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>文化咖啡店</h1>
+  <p>在陽明山，品味一杯文化與香氣</p>
+</header>
+
+<nav>
+  <a href="#about">關於我們</a>
+  <a href="#menu">咖啡菜單</a>
+  <a href="#contact">聯絡資訊</a>
+</nav>
+
+<section id="about">
+  <div class="about">
+    <h2>關於文化咖啡店</h2>
+    <p>
+      文化咖啡店座落於陽明山華岡路，融合自然、人文與咖啡香氣，
+      提供舒適的空間與精選咖啡，讓每位來訪的客人都能放慢步調，
+      享受屬於自己的片刻時光。
+    </p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="menu">
+    <h2>咖啡菜單</h2>
+
+    <div class="menu-items">
+
+      <div class="menu-item">
+        <img src="1.png">
+        <h3>美式咖啡</h3>
+        <p>經典純粹，回甘順口</p>
+        <p>$150</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="2.png">
+        <h3>拿鐵咖啡</h3>
+        <p>濃郁咖啡與香滑牛奶</p>
+        <p>$150</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="4.png">
+        <h3>手沖單品</h3>
+        <p>每日精選咖啡豆</p>
+        <p>$150</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="5.png">
+        <h3>冰釀咖啡</h3>
+        <p>清爽順口，夏日首選</p>
+        <p>$150</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>聯絡我們</h2>
+    <p><strong>店名：</strong>文化咖啡店</p>
+    <p><strong>地址：</strong>台北市陽明山華岡路77號</p>
+    <p><strong>電話：</strong>0800-987-654</p>
+    <a class="btn" href="tel:0800987654">立即撥打</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 文化咖啡店 Culture Coffee. All Rights Reserved.</p>
+</footer>
+
+<script>
+  // 簡單的導覽平滑滾動效果
+  document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({
+        behavior: 'smooth'
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
